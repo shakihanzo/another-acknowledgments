@@ -1,2 +1,0 @@
-# another-acknowledgments
-more acknowledgments
